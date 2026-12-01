@@ -5,10 +5,18 @@ permalink: /projects/
 author_profile: true
 ---
 
-{% include base_path %}
+<div style="border: 1px solid #e0e0e0; border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; max-width: 720px;">
+  <h2 style="margin-top: 0;">Guideline-Grounded Decision-Making Annotation Platform</h2>
+<p style="margin-bottom: 0.75rem;">
+    An interactive web interface for collecting fine-grained human rationales in guideline-grounded decision-making tasks like content moderation and resume screening. Users highlight and draw labeled links between a document and the specific rules it satisfies or violates, capturing the reasoning behind their final judgment. Built to collect our GGDM dataset (currently under review).
+  </p>
 
+  <a href="https://unhnlp.cs.unh.edu/demo" target="_blank" rel="noopener noreferrer">
+    <img src="/images/ggdm-demo.png" alt="Preview of the GGDM interactive annotation demo" style="width: 100%; max-height: 360px; object-fit: cover; object-position: top; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 0.85rem;">
+  </a>
 
-{% for post in site.projects %}
-  {% include archive-single.html %}
-{% endfor %}
-
+  <div>
+    <a href="https://unhnlp.cs.unh.edu/demo" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Try Live Demo &#8599;</a>
+    <a href="/publication/2026-01-01-ggdm-dataset" class="btn btn--inverse">Related Manuscript</a>
+  </div>
+</div>
