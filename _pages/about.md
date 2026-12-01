@@ -13,24 +13,18 @@ redirect_from:
     <p class="about-subtitle">PhD Candidate in Computer Science · University of New Hampshire</p>
 
     <p>
-      I am a fifth-year PhD candidate in Computer Science at the University of New Hampshire, advised by <a href="https://samuelcarton.com/">Dr. Samuel Carton</a>. My research lies at the intersection of Human-Computer Interaction (HCI) and AI, focusing on how people collaborate with large language models in complex decision-making tasks. Most recently, I have worked on evidence-grounded methods for verifying model outputs and fostering appropriate reliance. More broadly, I am interested in designing AI systems that support human agency and mitigate cognitive deskilling.
+      I am a fifth-year PhD candidate in Computer Science at the University of New Hampshire, advised by <a href="shcarton.github.io/">Dr. Samuel Carton</a>. My research lies at the intersection of Human-Computer Interaction (HCI) and AI, focusing on how people collaborate with large language models in complex decision-making tasks. Most recently, I have worked on evidence-grounded methods for verifying model outputs and fostering appropriate reliance. More broadly, I am interested in designing AI systems that support human agency and mitigate cognitive deskilling.
     </p>
 
     <p>
       Prior to my PhD, I earned a B.S. in Statistics from UCLA and spent a year at Los Alamos National Laboratory as a data scientist in the nuclear-radiochemistry division, where I built a statistical screening pipeline for identifying compositional markers in post-detonation debris.
     </p>
 
-    <div class="about-links">
-      <a href="mailto:ke1066@usnh.edu" class="link-pill">Email</a>
-      <a href="https://scholar.google.com/citations?user=y7GOR7cAAAAJ" target="_blank" rel="noopener noreferrer" class="link-pill">Google Scholar</a>
-      <a href="https://github.com/ke1066" target="_blank" rel="noopener noreferrer" class="link-pill">GitHub</a>
-      <a href="/cv/" class="link-pill">CV</a>
-    </div>
   </div>
 
   <!-- Delete this div completely if you'd rather go photo-free for now -->
   <div class="about-hero__photo">
-    <img src="/images/profile.jpg" alt="Karl Elbakian">
+    <img src="/images/profile.png" alt="Karl Elbakian">
   </div>
 </div>
 
