@@ -9,8 +9,8 @@ redirect_from:
 
 <div class="about-hero">
   <div class="about-hero__text">
-    <h1 class="about-greeting">Hi, I'm Karl.</h1>
-    <p class="about-subtitle">PhD Candidate in Computer Science · University of New Hampshire</p>
+    <h1 class="about-greeting">Hi, I'm Karl!</h1>
+    <p class="about-subtitle">PhD Candidate in Computer Science - University of New Hampshire</p>
 
     <p>
       I am a fifth-year PhD candidate in Computer Science at the University of New Hampshire, advised by <a href="shcarton.github.io/">Dr. Samuel Carton</a>. My research lies at the intersection of Human-Computer Interaction (HCI) and AI, focusing on how people collaborate with large language models in complex decision-making tasks. Most recently, I have worked on evidence-grounded methods for verifying model outputs and fostering appropriate reliance. More broadly, I am interested in designing AI systems that support human agency and mitigate cognitive deskilling.
