@@ -24,7 +24,8 @@ redirect_from:
 
   <!-- Delete this div completely if you'd rather go photo-free for now -->
   <div class="about-hero__photo">
-    <img src="/images/profile.png" alt="Karl Elbakian">
+    <img src="/images/profile.jpg" alt="Karl Elbakian">
+    <!--<img src="/images/profile.png" alt="Karl Elbakian"> -->
   </div>
 </div>
 
